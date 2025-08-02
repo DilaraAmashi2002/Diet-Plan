@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+*{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-transform: capitalize;
+    transition: all .2s linear;
+}
+
+.payment-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    min-height: 100vh;
+    padding-bottom: 70px;
+}
+
+.payment-container form{
+    padding: 20px;
+    width: 700px;
+    box-shadow: 0 5px 10px rgb(0, 0, 0, .1)
+}
+
+.payment-container form .raw{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.payment-container form .raw .col{
+    flex: 1 1 250px;
+}
+
+.payment-container form .raw .col .title{
+    font-size: 20px;
+    color: #333;
+    padding-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.payment-container form .raw .col .inputBox{
+    margin: 15px 0;
+}
+
+.payment-container form .raw .col .inputBox span{
+    margin-bottom: 10px;
+    display: block;
+}
+
+.payment-container form .raw .col .inputBox input{
+    width: 100%;
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+    font-size: 15px;
+    text-transform: none;
+}
+
+.payment-container form .raw .col .inputBox input:focus{
+    border: 1px solid black;
+}
+
+.payment-container form .raw .col .flex{
+    display: flex;
+    gap: 15px;
+}
+
+.payment-container form .raw .col .flex .inputBox{
+    margin-top: 5px;
+}
+
+.payment-container form .raw .col .inputBox img{
+    height: 34px;
+    margin-top: 5px;
+    filter: drop-shadow(0 0 1px #000);
+}
+
+.payment-container form .submit-btn{
+    width: 100%;
+    padding: 12px;
+    font-size: 17px;
+    background: #27ae60;
+    margin-top: 5px;
+    cursor: pointer;
+}
+.payment-container form .raw .col .inputBox select {
+    width: 100%;
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+    font-size: 15px;
+    text-transform: none;
+    appearance: none; 
+    background: url('../content/images/down-arrow.png') no-repeat right center; 
+    background-size: 20px; 
+}
+
+.payment-container form .raw .col .inputBox select:focus {
+    border: 1px solid black;
+}

@@ -1,0 +1,223 @@
+:root {
+	--primary-blue: #3D5A80;
+	--light-blue: #6D98BA;
+	--dark-blue: #001e4e;
+	--gray: #A8BACC;
+	--yellow: #FFD166;
+	--green: #4CAF50;
+	--red: #E57373;
+    --logo1: #f29e23;
+    --logo2: #06a9b1;
+}
+.hero{
+    height: 90vh;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(../images/header-hero@2x.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+.hero .container .hero-text-1{
+    font-size: 4.5em;
+    color: var(--logo1);
+}
+.hero .container .hero-text-2{
+    font-size: 3.5em;
+    color: var(--logo2);
+}
+.hero .container .hero-btn{
+    background-color: var(--logo1);
+    color: white;
+    padding: 15px 30px;
+    width: 350px;
+    border: white solid 1px;
+    border-radius: 30px;
+    font-size: 1.5rem;
+}
+.hero .container .hero-btn i{
+    display: none;
+}
+.hero .container .hero-btn:hover{
+    background-color: var(--logo2);
+    transition: all  .3s ease;
+}
+.hero .container .hero-btn:hover i{
+    display: inline-block;
+}
+.home-services{
+    margin-top: 50px;
+}
+.home-services .title{
+    text-align: center;
+    vertical-align: middle;
+}
+.home-services .title h3{
+    font-size: 42px;
+    text-transform: uppercase;
+}
+.home-services .title h3 span{
+    color: var(--logo1);
+}
+.home-services .title img{
+    width: 250px;
+}
+.home-services .container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px 10px;
+}
+.home-services .container .service-card{
+    padding: 10px 10px;
+    width: 30%;
+    margin: 0px 5px;
+    background-color: rgb(245, 245, 245);
+    border-radius: 30px;
+    box-shadow: lightgray 5px 5px 5px 5px;    
+}
+.service-card .service-image{
+    width: 100%;
+    height: 300px;
+    border-radius: 30px;
+}
+.service-card .service-name{
+    text-align: center;
+    font-size: 28px;
+    text-transform: uppercase;
+    color: var(--logo2);
+}
+.service-card .service-desc{
+    padding: 5px 10px;
+    text-align: justify;
+}
+.service-card a{
+    text-decoration: none;
+}
+.service-card .service-btn{
+    display: block;
+    margin: 0 auto;
+    padding: 15px 15px;
+    width: 200px;
+    border:0px;
+    border-radius: 30px;
+    background-color: var(--logo1);
+    color: white;
+    font-size: 16px;
+}
+.service-card .service-btn:hover{
+    background-color: var(--logo2);
+    transition: all 0.5s ease;
+}
+.service-card .service-btn:hover i {
+    transform: translateX(25px);
+    transition: all 0.5s ease;
+}
+.home-about{
+    margin-top: 80px;
+    padding: 10px 25px;
+}
+.home-about .about-containter{
+    padding: 10px 30px;
+    display:flex;
+    justify-content: center;
+}
+.home-about .about-containter img{
+    width: 50% !important;
+    height: 90vh !important;
+    border-radius: 10px;
+    box-shadow: lightgray 5px 5px 5px 5px ;
+}
+.home-about .about-containter .about-info{
+    padding: 0px 30px;
+}
+.home-about .about-containter .about-info h2{
+    text-align: center;
+    font-size: 36px;
+}
+.home-about .about-containter .about-info p{
+    line-height: 2.5rem;
+    text-align: justify;
+}
+.notify{
+    text-align: center;
+    padding: 20px 0px;
+    margin: 0px 50px;
+    background-color: rgba(0, 255, 0, 0.2);
+}
+.consultant{
+    margin: 30px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+}
+.consultant .left-consultant{
+    max-width: 25%;
+}
+.consultant .left-consultant img{
+    max-width: 100%;
+    height: 100%;
+}
+.consultant .center-consultant{
+    width: 100%;
+    flex: 1;
+    background-color: rgb(238, 238, 238);
+    margin: 0px 20px;
+    padding: 20px 0px;
+    border-radius: 0px 30px 30px 30px;
+    box-shadow: lightgray 5px 5px 5px 5px;
+}
+.consultant .center-consultant h1{
+    text-align: center;
+    font-size: 32px;
+    letter-spacing: 10px;
+}
+.consultant .center-consultant p{
+    text-align: center;
+    color:rgb(130, 130, 130);
+}
+.consultant .center-consultant form{
+    padding: 0px 50px;
+}
+.form-group{
+    margin: 10px 0px;
+}
+.form-item{
+    width: 100%;
+    height: 2.5rem;
+    border: white solid 0px;
+    border-radius: 10px;
+    padding: 0px 15px;
+    outline: none;
+}
+.textarea{
+    height: 12rem;
+}
+.form-submit-btn{
+    padding: 12px 30px;
+    background-color: #06a9b1;
+    color:white;
+    cursor: pointer;
+    border:none;
+    border-radius: 10px
+}
+.consultant .right-consultant{
+    max-width: 25%;
+    flex: 1;
+}
+.consultant .right-consultant img{
+    max-width: 100%;
+    height: 100%;
+}
+.home-bottom{
+    margin-top: 100px;
+}
+.home-bottom img{
+    width: 100%;
+    height: auto;
+}

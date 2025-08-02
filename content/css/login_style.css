@@ -1,0 +1,96 @@
+:root {
+	--primary-blue: #3D5A80;
+	--light-blue: #6D98BA;
+	--dark-blue: #001e4e;
+	--gray: #A8BACC;
+	--yellow: #FFD166;
+	--green: #4CAF50;
+	--red: #E57373;
+    --logo1: #f29e23;
+    --logo2: #06a9b1;
+}
+main{
+    background-image: url(../images/login-bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 90vh;
+}
+.overlay{
+    min-height: 90vh;
+    width: 100%;
+    background-color: rgb(0, 0, 0,0.5);
+}
+.signin-form{
+    padding-top: 50px;
+    padding-left: 30%;
+}
+.form-container{
+    width: 500px;
+    height: 70vh;
+    background-color: rgb(255, 255, 255,  0.1);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,.6);
+    font-family:'Open Sans', sans-serif;
+    color: white;
+}
+.form-container h2{
+    text-align: center;
+    padding-top: 25px;
+    text-transform: uppercase;
+}
+.form-container form{
+    width: 400px;
+    padding: 10px 30px;
+}
+.form-group{
+    margin: 30px 0px;
+    width: 100%;
+}
+.form-item{
+    width: 100%;
+    height: 2.5rem;
+    border: white solid 0px;
+    border-radius: 10px;
+    padding: 0px 15px;
+    outline: none;
+}
+.form-submit-btn{
+    display: block;
+    margin: auto;
+    padding: 12px 50px;
+    background-color: var(--logo1);
+    font-weight: 700;
+    color:white;
+    cursor: pointer;
+    border:none;
+    border-radius: 10px
+}
+.pw-forgot{
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+.form-submit-btn:hover{
+    background-color: var(--logo2);
+    transition: all 0.5s ease;
+}
+.form-container hr{
+    margin-left: 5%;
+    width: 90%;
+}
+.form-container p{
+    text-align: center;
+    margin-top: 10px;
+}
+.form-container p a{
+    text-decoration: none;
+    color: white;
+}
+.error{
+    background-color: rgba(255, 0, 0, 0.8);
+    color: white;
+    padding: 10px 15px;
+    margin-top: 5px;
+    border-radius: 10px;
+}

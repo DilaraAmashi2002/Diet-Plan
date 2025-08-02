@@ -1,0 +1,166 @@
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Profile section */
+.profile-section, .info-section {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 22px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.profile-section{
+    width: 300px;
+}
+.info-section{
+    width: 600px;
+}
+
+.profile-section h2, .info-section h2 {
+    margin-bottom: 20px;
+}
+
+.profile-details{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.user-info{
+    align-items: left;
+}
+
+.profile-photo, .edit-profile, .settings, .info-item {
+    margin-bottom: 20px;
+}
+
+.profile-photo img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.edit-profile button, .settings input, .info-item button, .save-button , .logout input, .reset-pass{
+    padding: 10px 20px;
+    border: none;
+    background-color: #363b34;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+.edit-profile button:hover, .settings button:hover, .info-item button:hover, .save-button:hover , .logout input:hover, .reset-pass:hover{
+    opacity: 0.8;
+}
+
+/* Add border to sections */
+.profile-section, .info-section {
+    border: 1px solid #ccc;
+}
+
+/* Add space between tabs */
+.profile-section, .info-section {
+    margin-top: 20px;
+}
+
+.heading-1{
+    padding-left: 50px; 
+    font-size: 30px; 
+    font-family: "Garamond", serif;
+    text-align: center;
+}
+
+.info{
+    padding-left: 50px; 
+    padding-right: 50px; 
+    font-size: 22px; 
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+
+/*Home Page Redirect Link*/
+.redirect{
+    font-size: 22px; 
+    font-family: "Garamond"; 
+    text-align: right; 
+    padding-right: 50px; 
+    padding-bottom: 50px;
+}
+.redirect a{
+    color: #333; 
+    text-decoration: none; 
+    font-weight: bold;
+}
+.edit-profile button, .info-item button, .edit-profile select, .info-item select {
+    padding: 10px 20px;
+    border: none;
+    background-color: #363b34;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.edit-profile input, .info-item input, .edit-profile select, .info-item select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+/* Hover effect for buttons and select boxes */
+.edit-profile button:hover, .info-item button:hover, .edit-profile select:hover, .info-item select:hover {
+    opacity: 0.8;
+}
+/* Feedback Section */
+.feedback-section {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 22px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    margin-top: 20px; 
+}
+
+.feedback-section h2 {
+    margin-bottom: 20px;
+}
+
+.feedback-form .info-item {
+    margin-bottom: 20px;
+}
+
+.feedback-form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.feedback-form select,
+.feedback-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.feedback-form button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #363b34;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.feedback-form button:hover {
+    opacity: 0.8;
+}

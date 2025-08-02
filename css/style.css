@@ -1,0 +1,10 @@
+.form{
+    width: 250px;
+    height: 380px;
+    background: linear-gradient(to top, rgba(41, 40, 38, 0.8)50%, rgba(41, 40, 38, 0.8)50%);
+    position: absolute;
+    top: -20px;
+    left: 870px;
+    border-radius: 10px;
+    padding: 25px;
+}

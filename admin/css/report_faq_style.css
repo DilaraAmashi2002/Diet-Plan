@@ -1,0 +1,412 @@
+.signup-columns {
+    display: flex;
+    justify-content: space-between;
+}
+
+.signup-column {
+    flex: 1;
+    padding: 0 25px; 
+}
+
+.signup-group {
+    margin-bottom: 15px; 
+}
+
+.signup-container {
+    width: 500px;
+    height: 80vh;
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .6);
+    font-family: 'Open Sans', sans-serif;
+    color: rgb(255, 255, 255);
+    margin: auto; 
+    margin-top: 0px; 
+}
+
+.signup-container h2 {
+    text-align: center;
+    padding-top: 25px;
+    text-transform: uppercase;
+}
+
+.signup-container form {
+    width: 400px;
+    padding: 10px 30px;
+     padding-bottom: 0px;
+}
+
+.signup-container .signup-group {
+    margin: 25px 0px; 
+    width: 100%;
+}
+
+.signup-container .signup-item {
+    width: 100%;
+    height: 2.5rem;
+    border: white solid 0px;
+    border-radius: 10px;
+    padding: 0px 15px;
+    outline: none;
+}
+
+.signup-container .signup-submit-btn {
+    display: block;
+    margin: auto;
+    padding: 12px 50px;
+    background-color: var(--logo1);
+    font-weight: 700;
+    color: white;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+}
+
+.signup-container .signup-submit-btn:hover {
+    background-color: var(--logo2);
+    transition: all 0.5s ease;
+}
+
+.signup-container hr {
+    margin-left: 5%;
+    width: 90%;
+}
+
+.signup-container p {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.signup-container p a {
+    text-decoration: none;
+    color: white;
+}
+
+.signup-container .signup-error {
+    background-color: rgba(255, 0, 0, 0.8);
+    color: white;
+    padding: 10px 15px;
+    margin-top: 5px;
+    border-radius: 10px;
+}
+/* Select box styling */
+.signup-container select.signup-item {
+    width: 100%;
+    height: 2.5rem;
+    border: none;
+    border-radius: 10px;
+    padding: 0px 15px;
+    outline: none;
+    background-color: rgba(0, 0, 0, 0.1);
+    color: white;
+}
+
+.signup-container select.signup-item option {
+    background-color: rgba(0, 0, 0, 0.1);
+    color: white;
+}
+
+.signup-container select.signup-item:hover,
+.signup-container select.signup-item:focus {
+    border: white solid 1px; 
+}
+.order-form {
+    width: 400px;
+    margin: auto;
+}
+
+.order-group {
+    margin-bottom: 15px;
+}
+
+.order-item {
+    width: calc(100% - 20px); 
+    height: 2.5rem;
+    border: white solid 0px;
+    border-radius: 10px;
+    padding: 0px 10px; 
+    outline: none;
+    background-color: rgba(0, 0, 0, 0.1);
+    color: white;
+}
+
+.order-item:focus {
+    border: white solid 1px;
+}
+
+.order-submit-btn {
+    display: block;
+    margin: auto;
+    padding: 12px 50px;
+    background-color: var(--logo1);
+    font-weight: 700;
+    color: white;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+}
+
+.order-submit-btn:hover {
+    background-color: var(--logo2);
+    transition: all 0.5s ease;
+}
+
+.order-inline {
+    display: flex;
+    justify-content: space-between;
+}
+
+.order-inline-item {
+    flex: 1;
+    margin-right: 10px; 
+}
+
+.order-inline-item:last-child {
+    margin-right: 0; 
+}
+.table-container {
+    width: 90%;
+    margin: auto;
+    margin-top: 20px;
+    height: 500px; 
+    overflow: auto; 
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th, .table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.table th {
+    background-color: var(--logo1);
+    color: white;
+}
+
+.table tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.table tr:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+.table tbody {
+    background-color: white;
+    color: black;
+}
+
+
+/* Responsive styling */
+@media screen and (max-width: 600px) {
+    .table th, .table td {
+        font-size: 14px;
+    }
+}
+.table-container h2 {
+    color: white;
+    text-align: center;
+}
+.report-btn,
+.report2-btn {
+    background-color: var(--logo1);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.report-btn:hover,
+.report2-btn:hover {
+    background-color: var(--logo2);
+}
+
+/* Modal styles */
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 999; 
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; 
+    background-color: rgba(0, 0, 0, 0.5); 
+}
+
+.modal-content {
+    background-color: #fefefe; 
+    position: absolute; 
+    left: 50%; 
+    top: 50%; 
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    border: 1px solid #888;
+    border-radius: 5px;
+    width: 80%; 
+    max-width: 500px; 
+}
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+/* Input fields in the modal */
+.modal-content input[type="text"] {
+    width: 100%;
+    height: 2.5rem;
+    border: none;
+    border-radius: 10px;
+    padding: 0px 15px;
+    margin-bottom: 15px;
+    outline: none;
+    background-color: rgba(0, 0, 0, 0.1);
+    color: rgb(0, 0, 0);
+}
+
+
+/* Submit button in the modal */
+.modal-content .modal-submit-btn {
+    display: block;
+    margin: auto;
+    padding: 12px 50px;
+    background-color: var(--logo1);
+    font-weight: 700;
+    color: white;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+}
+
+/* Hover effect for the submit button */
+.modal-content .modal-submit-btn:hover {
+    background-color: var(--logo2);
+    transition: all 0.5s ease;
+}
+.modal-content h2 {
+    text-align: center;
+}
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    #healthPlanModal, #healthPlanModal * {
+        visibility: visible;
+    }
+    #healthPlanModal {
+        position: absolute;
+        left: 0;
+        top: 0;
+    }
+}
+.btn {
+    padding: 6px 10px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+.btn-danger {
+    background-color: #f44336;
+}
+.add-faq-btn {
+    display: block;
+    margin: auto;
+    margin-top: 20px; 
+}
+ /* FAQ Modal styles */
+ .faqmodal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.faqmodal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    border-radius: 5px;
+    width: 80%;
+    max-width: 500px;
+}
+
+.faqmodal-content input[type="text"],
+.faqmodal-content textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.faqmodal-content input[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.faqmodal-content input[type="submit"]:hover {
+    background-color: #45a049;
+}
+/* CSS for custom alert */
+.custom-alert {
+    display: none; 
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 9999;
+}
+
+.custom-alert p {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+}
+.faq-container {
+    max-height: 400px; 
+    overflow-y: auto; 
+}
+.faq {
+    padding: 20px;
+    border-bottom: 1px solid #ccc;
+    list-style-type: none; 
+}
+.faq h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.faq p {
+    font-size: 16px;
+    line-height: 1.5;
+}
